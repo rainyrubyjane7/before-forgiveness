@@ -97,6 +97,8 @@
   color: #342d24;
 }
 
+.reading-kiss .prose { color: inherit; }
+
 .kiss-window {
   position: absolute;
   inset: 0;
@@ -109,30 +111,13 @@
   position: sticky;
   top: 0;
   display: block;
-  height: 100svh;
+  height: 100lvh;
   background:
-    linear-gradient(180deg, #f5f1e427, transparent 37%, #ede8dec9),
+    linear-gradient(90deg, #eee9dc70, #f8f4e9a6 17%, #f8f4e9a6 83%, #eee9dc70),
     url('./materials/voile.webp') center 48% / cover no-repeat;
 }
 
-.reading-kiss .chapter-front { padding-top: clamp(68px, 13svh, 136px); }
-
-.reading-kiss .chapter-heading {
-  background: #fbf8efeb;
-  border-color: #ab9a7f;
-}
-
-.reading-kiss .prose {
-  --paper-gutter: clamp(22px, 4vw, 38px);
-  max-width: calc(680px + 2 * var(--paper-gutter));
-  padding: clamp(24px, 4vw, 46px) var(--paper-gutter);
-  background: #faf7ee;
-  color: #302a23;
-  box-shadow: 0 12px 38px #2d241717;
-}
-
 @media (max-width: 680px) {
-  .reading-kiss .prose { margin-inline: -12px; padding-inline: 12px; }
   .reading:where(.reading-ch02, .reading-ch05, .reading-ch07) { --material-inset: 10%; }
   .reading-silence { background-position: 32% top, center, center; }
 }

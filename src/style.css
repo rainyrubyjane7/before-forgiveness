@@ -329,7 +329,7 @@ svg { flex-shrink: 0; vertical-align: middle; }
     repeating-linear-gradient(113deg, #776e550a 0 1px, transparent 1px 5px),
     radial-gradient(ellipse at 50% 6%, var(--paper-light), transparent 37rem),
     linear-gradient(90deg, var(--paper-shadow), var(--paper) 19%, var(--paper) 81%, var(--paper-shadow));
-  padding-inline: 24px;
+  padding-inline: max(24px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
 }
 .chapter-heading .eyebrow { font: 13px Georgia, serif; letter-spacing: .23em; }
 .chapter-heading h1 { letter-spacing: .075em; }
@@ -353,7 +353,9 @@ svg { flex-shrink: 0; vertical-align: middle; }
   text-align: left;
 }
 .prose > p {
-  text-align: start;
+  text-align: justify;
+  text-align-last: start;
+  text-wrap: wrap;
   text-indent: 2em;
   margin-bottom: .83em;
   word-break: normal;

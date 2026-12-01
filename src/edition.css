@@ -73,7 +73,6 @@ h1,h2,h3,.music-details strong,.prose {font-weight:400}
 .reading-inner {max-width:900px}
 .chapter-heading .eyebrow {letter-spacing:.24em}
 .prose {font-weight:400;letter-spacing:.012em;font-kerning:normal}
-.prose p {text-wrap:pretty}
 .reading .reading-nav .primary:hover {color:var(--paper);background:var(--ink);filter:brightness(.92)}
 .reading .chapter-heading {position:relative}
 .reading-ch02 .chapter-heading,.reading-ch05 .chapter-heading,.reading-ch08 .chapter-heading {
