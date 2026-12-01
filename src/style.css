@@ -353,11 +353,11 @@ svg { flex-shrink: 0; vertical-align: middle; }
   text-align: left;
 }
 .prose > p {
-  text-align: justify;
-  text-align-last: start;
+  text-align: start;
   text-indent: 2em;
   margin-bottom: .83em;
   word-break: normal;
+  word-spacing: normal;
   hyphens: none;
 }
 .prose hr { width: 84px; border: 0; border-top: 1px solid var(--accent); margin: 1.75em auto; }

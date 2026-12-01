@@ -89,13 +89,14 @@ function Cover({ progress, resume }: { progress: Progress; resume: () => void })
     <div className="jacket">
       <figure className="cover-plate">{coverMedia && <img src={source(coverMedia.src)} alt="" fetchPriority="high" />}</figure>
       <div className="cover-copy">
-      <h1 id="cover-title" tabIndex={-1} aria-label={title}><span>在获得</span><br /><span>原谅之前</span></h1>
-      <p className="cover-author">作者：狗点什么</p>
-      <div className="cover-actions">
-        <a className="button primary" href="#ch01">开始阅读</a>
-        {progress.checkpoint && <button className="button quiet" type="button" onClick={resume}>继续阅读</button>}
+        <h1 id="cover-title" tabIndex={-1} aria-label={title}><span>在获得</span><br /><span>原谅之前</span></h1>
+        <p className="cover-author">作者：狗点什么</p>
+        <div className="cover-actions">
+          <a className="button primary" href="#ch01">开始阅读</a>
+          {progress.checkpoint && <button className="button quiet" type="button" onClick={resume}>继续阅读</button>}
+        </div>
       </div>
-    </div></div>
+    </div>
   </section>
 }
 
@@ -166,6 +167,7 @@ function Reading({ id, finish }: { id: ReadingId; finish: (id: EndingId) => void
   const previousText = chapter > 0 ? `上一章 · ${shortTitle(chapterIds[chapter - 1])}` : chapter === 0 ? '返回封面' : id === 'extra' ? '返回番外入口' : '返回选择'
   const nextText = chapter >= 0 && chapter < 8 ? `下一章 · ${shortTitle(chapterIds[chapter + 1])}` : '进入选择'
   return <article className={`reading reading-${id}`} style={theme}>
+    {id === 'kiss' && <div className="kiss-window" aria-hidden="true" />}
     <div className="reading-inner">
       <div className="chapter-front"><header className="chapter-heading">
         <SectionOrnament />
